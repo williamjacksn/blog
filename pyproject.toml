@@ -3,7 +3,7 @@ name = "blog"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.15"
 dependencies = [
     "htpy>=26.5.1",
     "markdown>=3.11.2",
@@ -19,4 +19,4 @@ dev = [
 ]
 
 [tool.ruff.lint]
-extend-select = ["ANN", "DTZ", "E", "F", "FURB", "I", "ICN", "PERF", "Q", "RSE", "RUF", "S", "UP"]
+extend-select = ["ANN", "DTZ", "E", "F", "FURB", "I", "ICN", "PERF", "Q", "RSE", "RUF", "S", "UP", "W"]
